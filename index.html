@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Propuesta para Temple</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Outfit:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<p class="aviso">Propuesta de rediseño no oficial</p>
+<header><a class="logo" href="#birras">TEMPLE</a>
+  <nav aria-label="Secciones"><a href="#birras">Birras</a><a href="#comida">Comida</a><a href="#musica">Música</a><a href="#bares">Bares</a><a href="#club">Club Social</a></nav>
+  <a class="boton chico" href="#plan">Reservar</a></header>
+<main>
+<section id="birras" class="barra">
+  <div class="titular"><h1>Encuentro, birra y música</h1><p>Elegí una birra y armá el plan con tus amigos.</p>
+    <p class="acciones"><a class="boton" href="#plan">Armar el plan</a><a class="boton borde" href="#bares">Buscar un bar</a></p></div>
+  <canvas id="copa" role="img" aria-label="Copa en 3D con la birra elegida"></canvas>
+  <div class="ficha" aria-live="polite"><h2 id="bNombre"></h2><p id="bTexto"></p><ul id="bTags"></ul></div>
+  <div class="canillas" id="canillas" role="group" aria-label="Elegir birra"></div>
+</section>
+
+<section id="plan" class="banda plan">
+  <div><h2>¿Cuál es el plan?</h2>
+    <form id="fPlan">
+      <fieldset><legend>Salida</legend><div class="chips" id="cPlanes"></div></fieldset>
+      <fieldset><legend>¿Cuántos son?</legend><div class="paso"><button type="button" data-p="-1" aria-label="Una persona menos">−</button><output id="personas">4</output><button type="button" data-p="1" aria-label="Una persona más">+</button></div></fieldset>
+      <label for="bar">¿En qué bar?<select id="bar"></select></label>
+      <div class="dos"><label for="dia">Día<input type="date" id="dia" required></label><label for="hora">Hora<select id="hora"></select></label></div>
+    </form></div>
+  <aside class="ticket"><div><b class="logo">TEMPLE</b><h3 id="tPlan"></h3><dl><dt>Dónde</dt><dd id="tBar"></dd><dt>Cuándo</dt><dd id="tCuando"></dd><dt>Quiénes</dt><dd id="tCuantos"></dd><dt>Primera ronda</dt><dd id="tBirra"></dd></dl></div>
+    <button class="boton" id="pedir" form="fPlan">Pedir la reserva</button></aside>
+</section>
+
+<section id="comida" class="banda comida">
+  <div class="foto"><img src="https://cdn-admin.rayapp.io/static/online-ordering/img/page-builder/1/sections/00889014-5eaa-4b5c-b904-ecf9e2ade91b/desktop-optimized.webp" alt="Hamburguesas, panchos, sándwiches y papas crinkle sobre una mesa de madera" loading="lazy" width="1075" height="810"></div>
+  <div><h2>Ya no somos papas con cheddar</h2><div class="chips" id="filtros" role="group" aria-label="Filtrar la carta"></div></div>
+  <ul id="carta"></ul>
+  <a class="boton" href="https://www.pedidosya.com.ar/cadenas/the-temple-bar" target="_blank" rel="noopener">Pedir por PedidosYa</a>
+</section>
+
+<section id="musica" class="banda musica">
+  <h2>Lo que suena</h2><p>Agenda de muestra: Temple cargaría acá sus fechas reales.</p>
+  <div class="muro">
+    <article style="--c:#ffd02e;--i:#17090f;--r:-3deg"><b>Jueves</b><h3>Banda en vivo</h3><svg viewBox="0 0 200 130" aria-hidden="true"><path d="M20 105 128 36l14 20L42 124z" fill="#17090f"/><circle cx="46" cy="94" r="34" fill="#d31367"/><circle cx="78" cy="76" r="25" fill="#d31367"/><circle cx="60" cy="86" r="12" fill="#17090f"/><path d="m134 34 38-24 14 20-38 24z" fill="#17090f"/><path d="M36 100 176 16" stroke="#fff" stroke-width="3"/></svg><p>Bar y horario por confirmar</p></article>
+    <article style="--c:#d31367;--i:#fff;--r:2deg"><b>Viernes</b><h3>DJ hasta el cierre</h3><svg viewBox="0 0 200 130" aria-hidden="true"><circle class="disco" cx="92" cy="65" r="60" fill="#17090f"/><circle cx="92" cy="65" r="44" fill="none" stroke="#ffffff55" stroke-width="2"/><circle cx="92" cy="65" r="32" fill="none" stroke="#ffffff55" stroke-width="2"/><circle cx="92" cy="65" r="19" fill="#ffd02e"/><circle cx="92" cy="65" r="4" fill="#17090f"/><path d="M176 10v62l-46 30" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/></svg><p>Bar y horario por confirmar</p></article>
+    <article style="--c:#67cdbb;--i:#17090f;--r:-1.5deg"><b>Domingo</b><h3>Micrófono abierto</h3><svg viewBox="0 0 200 130" aria-hidden="true"><path d="m96 62 64 58-14 10-66-54z" fill="#17090f"/><circle cx="70" cy="48" r="42" fill="#d31367"/><path d="M34 26 92 84M50 12l54 54M29 48l36 41M72 6l39 38M112 40 62 89M104 22 44 82M84 8 32 60" stroke="#17090f" stroke-width="3"/></svg><p>Bar y horario por confirmar</p></article>
+  </div>
+  <a class="boton" href="https://www.youtube.com/@TEMPLE_MUSIC" target="_blank" rel="noopener">Escuchar TEMPLE Music</a>
+</section>
+
+<section id="bares" class="banda bares">
+  <h2>18 bares, de Salta a Río Gallegos</h2>
+  <div class="buscar"><label for="busca">Buscar por barrio o ciudad<input id="busca" type="search" placeholder="Por ejemplo, Recoleta"></label><div class="chips" id="zonas" role="group" aria-label="Filtrar por zona"></div></div>
+  <ul id="lista"></ul><button class="boton" id="mas">Ver los 18 bares</button><p id="nada" hidden>No hay bares con esa búsqueda.</p>
+</section>
+
+<section id="club" class="banda club"><h2>Volver tiene premio</h2>
+  <div><p>En TEMPLE Club Social sumás puntos cada vez que reservás, pedís delivery o venís al bar.</p><a class="boton" href="https://temple.com.ar/loyalty" target="_blank" rel="noopener">Sumarme con mi teléfono</a></div></section>
+<section class="banda preguntas"><h2>Antes de venir</h2><div id="faq"></div></section>
+</main>
+<footer class="banda"><b class="logo">TEMPLE</b><p>Beber con moderación. Prohibida su venta a menores de 18 años.</p><p>Propuesta de rediseño no oficial. Marca, carta y fotos pertenecen a Temple.</p></footer>
+<nav class="abajo" aria-label="Accesos rápidos"><a href="#bares">Bares</a><a class="fuerte" href="#plan">Reservar</a><a href="https://www.pedidosya.com.ar/cadenas/the-temple-bar" target="_blank" rel="noopener">Pedir</a></nav>
+
+<dialog id="edad" aria-labelledby="hEdad"><b class="logo">TEMPLE</b><h2 id="hEdad">¿Tenés 18 o más?</h2><p id="tEdad">Acá hablamos de birra, así que necesitamos preguntarte.</p><div class="dos"><button class="boton" id="si">Sí, entrar</button><button class="boton borde" id="no">No</button></div></dialog>
+<dialog id="mensaje" aria-labelledby="hMsg"><h2 id="hMsg">Así llegaría al bar</h2><p>Es una propuesta: no se envió ninguna reserva.</p><pre id="txt"></pre><button class="boton" id="cerrar">Cerrar</button></dialog>
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script><script src="datos.js"></script><script src="copa.js"></script><script src="app.js"></script>
+</body></html>
